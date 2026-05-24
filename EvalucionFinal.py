@@ -19,13 +19,13 @@ videoteca = [
 # estos dos criterios:
 # 1) La calificación es mayor o igual a la calificación mínima.
 # 2) El año de lanzamiento es mayor o igual al año límite.
-def contar_titulos(matriz, calificacion_minima, añio_limite):
+def contar_titulos(matriz, calificacion_minima, año_limite):
 
     contador = 0
 
     for titulo in matriz:
 
-        if titulo[2] >= calificacion_minima and titulo[1] >= añio_limite:
+        if titulo[2] >= calificacion_minima and titulo[1] >= año_limite:
 
             contador += 1
 
@@ -39,9 +39,9 @@ def contar_titulos(matriz, calificacion_minima, añio_limite):
 
 # Datos de prueba   
 calificacion = 8
-añio = 2015
+año = 2015
 
-resultado = contar_titulos(videoteca, calificacion, añio)
+resultado = contar_titulos(videoteca, calificacion, año)
 
 # Imprime la cantidad total de títulos que cumplen los criterios
 print("Cantidad de títulos que cumplen los criterios:", resultado)
